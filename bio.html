@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Bio Plates</title>
+  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+</head>
+<body>
+
+<header>
+  <div class="logo">Uttam Enterprise</div>
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="cart.html">Cart (<span id="cart-count">0</span>)</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="products">
+
+
+
+  <!-- Bio Plate Medium -->
+  <div class="card">
+    <img src="https://tse4.mm.bing.net/th/id/OIP.nlGajKEDdI6UnfTdIoqw8wHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Bio Plate Medium">
+    <h3>Round plate</h3>
+    <h4 class="price">₹100/50pcs</h4>
+    <button class="btn" onclick="addToCart('Round plate', 100)">
+      Add to Cart
+    </button>
+  </div>
+
+  <!-- Bio Plate Large -->
+  <div class="card">
+    <img src="https://tse2.mm.bing.net/th/id/OIP.yhYzlyvGCU4TmMEe3YesfQHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Bio Plate Large">
+    <h3>4 cp</h3>
+    <h4 class="price">₹150/25pcs</h4>
+    <button class="btn" onclick="addToCart('4 cp', 150)">
+      Add to Cart
+    </button>
+  </div>
+
+</section>
+
+<footer>
+  <div class="footer-container">
+    <div>
+      <h3>Uttam Enterprise</h3>
+      <p>Wholesale disposable products supplier.</p>
+    </div>
+
+    <div>
+      <h3>Quick Links</h3>
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="cart.html">Cart</a>
+      <a href="contact.html">Contact</a>
+    </div>
+
+    <div>
+      <h3>Contact</h3>
+      <p>📞 9877xxxxxx</p>
+      <p>📧 uttamenterprise@gmail.com</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">© 2026 Uttam Enterprise</div>
+</footer>
+
+<script src="cart.js"></script>
+<script>
+  updateCartCount();
+</script>
+
+</body>
+</html>

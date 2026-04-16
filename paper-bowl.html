@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Paper Bowls</title>
+  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+</head>
+<body>
+
+<header>
+  <div class="logo">Uttam Enterprise</div>
+  <nav>
+    <ul>
+      <li><a href="bowls.html">← Back to Bowls</a></li>
+      <li><a href="cart.html">Cart (<span id="cart-count">0</span>)</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="products">
+
+  <div class="card">
+    <img src="https://5.imimg.com/data5/TL/MI/OB/SELLER-85316841/silver-paper-dona-500x500.png" alt="Paper Bowl Small">
+    <h3>Paper Bowl Small</h3>
+    <h4 class="price">₹15/20pcs</h4>
+    <button class="btn" onclick="addToCart('Paper Bowl Small', 15)">Add to Cart</button>
+  </div>
+
+
+  <div class="card">
+    <img src="https://m.media-amazon.com/images/I/81EfkhDAbwL._AC_SS450_.jpg" alt="Paper Bowl Large">
+    <h3>Paper Bowl Large</h3>
+    <h4 class="price">₹35/40pcs</h4>
+    <button class="btn" onclick="addToCart('Paper Bowl Large', 35)">Add to Cart</button>
+  </div>
+
+</section>
+<footer>
+  <div class="footer-container">
+    <div>
+      <h3>Uttam Enterprise</h3>
+      <p>Wholesale disposable products supplier.</p>
+    </div>
+
+    <div>
+      <h3>Quick Links</h3>
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="cart.html">Cart</a>
+      <a href="contact.html">Contact</a>
+    </div>
+
+    <div>
+      <h3>Contact</h3>
+      <p>📞 9877xxxxxx</p>
+      <p>📧 uttamenterprise@gmail.com</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">© 2026 Uttam Enterprise</div>
+</footer>
+
+<script src="cart.js"></script>
+<script>
+  updateCartCount();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,99 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Contact</title>
+<link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+</head>
+<body>
+
+<header>
+  <div class="logo">Uttam Enterprise</div>
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="cart.html">Cart (<span id="cart-count">0</span>)</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.php">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="section">
+  <h2>Contact Us</h2>
+
+  <p>📍 Your Shop Address</p>
+  <p>📞 9877xxxxxx</p>
+  <p>📧 uttamenterprise@gmail.com</p>
+
+  <!-- CONTACT FORM -->
+  <form action="contact.php" method="POST" class="contact-form">
+
+    <div class="form-group">
+      <input type="text" name="name" id="cname" placeholder="Your Name" required>
+    </div>
+
+    <div class="form-group">
+      <input type="text" name="phone" id="cphone" placeholder="Phone Number" maxlength="10" required>
+    </div>
+
+    <div class="form-group">
+      <input type="email" name="email" id="cemail" placeholder="Email (abc@gmail.com)" required>
+    </div>
+
+    <div class="form-group">
+      <textarea name="message" id="cmessage" placeholder="Your Message" required></textarea>
+    </div>
+
+    <button type="submit" class="btn">Send Message</button>
+
+  </form>
+</section>
+
+<footer>
+  <div class="footer-container">
+    <div>
+      <h3>Uttam Enterprise</h3>
+      <p>Wholesale disposable products supplier.</p>
+    </div>
+    <div>
+      <h3>Quick Links</h3>
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="cart.html">Cart</a>
+      <a href="contact.php">Contact</a>
+    </div>
+    <div>
+      <h3>Contact</h3>
+      <p>📞 9877xxxxxx</p>
+      <p>📧 uttamenterprise@gmail.com</p>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2026 Uttam Enterprise</div>
+</footer>
+
+<script src="cart.js"></script>
+
+<script>
+// NAME → only letters
+document.getElementById("cname").addEventListener("input", function(){
+  this.value = this.value.replace(/[^A-Za-z ]/g,'');
+});
+
+// PHONE → only numbers + max 10 digits
+document.getElementById("cphone").addEventListener("input", function(){
+  this.value = this.value.replace(/[^0-9]/g,'').slice(0,10);
+});
+
+// EMAIL cleaning
+document.getElementById("cemail").addEventListener("input", function(){
+  this.value = this.value.replace(/[^a-zA-Z0-9@._]/g,'');
+});
+
+</script>
+
+</body>
+</html>

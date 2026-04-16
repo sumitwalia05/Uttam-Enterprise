@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Plastic Plates</title>
+  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+</head>
+<body>
+
+<header>
+  <div class="logo">Uttam Enterprise</div>
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="cart.html">Cart (<span id="cart-count">0</span>)</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="products">
+
+
+
+  <!-- Plastic Plate Medium -->
+  <div class="card">
+    <img src="https://triosqatar.com/wp-content/uploads/2024/01/07-1-600x600.jpg" alt="Round plate">
+    <h3>Round plate</h3>
+    <h4 class="price">₹60/50pcs</h4>
+    <button class="btn" onclick="addToCart('Round plate', 60)">
+      Add to Cart
+    </button>
+  </div>
+
+  <!-- Plastic Plate Large -->
+  <div class="card">
+    <img src="https://5.imimg.com/data5/SELLER/Default/2022/4/DE/XB/UQ/28142800/china-disposable-plate-1000x1000.jpg" alt="Plastic Plate Large">
+    <h3>4 cp</h3>
+    <h4 class="price">₹110/25pcs</h4>
+    <button class="btn" onclick="addToCart('4 cp', 110)">
+      Add to Cart
+    </button>
+  </div>
+
+</section>
+
+<footer>
+  <div class="footer-container">
+    <div>
+      <h3>Uttam Enterprise</h3>
+      <p>Wholesale disposable products supplier.</p>
+    </div>
+
+    <div>
+      <h3>Quick Links</h3>
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="cart.html">Cart</a>
+      <a href="contact.html">Contact</a>
+    </div>
+
+    <div>
+      <h3>Contact</h3>
+      <p>📞 9877xxxxxx</p>
+      <p>📧 uttamenterprise@gmail.com</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">© 2026 Uttam Enterprise</div>
+</footer>
+
+<script src="cart.js"></script>
+<script>
+  updateCartCount();
+</script>
+
+</body>
+</html>

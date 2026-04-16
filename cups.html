@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Cups - Uttam Enterprise</title>
+  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+</head>
+<body>
+
+<header>
+  <div class="logo">Uttam Enterprise</div>
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="cart.html">Cart (<span id="cart-count">0</span>)</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="section">
+  <h2>Cups</h2>
+
+  <div class="products">
+
+    <!-- Tea Cup -->
+     <div class="card">
+    <img src="https://m.media-amazon.com/images/I/614-bxc2pCS._SL1500_.jpg" alt="tea cup">
+    <h3>Coffee cups</h3>
+    <h4 class="price">₹60/80pcs</h4>
+    <button class="btn" onclick="addToCart('Coffee cups', 60)">
+      Add to Cart
+    </button>
+  </div>
+
+    <!-- Water Cup -->
+    <div class="card">
+    <img src="https://m.media-amazon.com/images/I/81KBaC-Jq3L.jpg" alt="plastic cup">
+    <h3>Plastic cups</h3>
+    <h4 class="price">₹45/50pcs</h4>
+    <button class="btn" onclick="addToCart('plastic cups', 45)">
+      Add to Cart
+    </button>
+  </div>
+
+   <div class="card">
+    <img src="https://m.media-amazon.com/images/I/81jODp47-3L._AC_.jpg" alt="red cup">
+    <h3>Red cups</h3>
+    <h4 class="price">₹200/20pcs</h4>
+    <button class="btn" onclick="addToCart('red cup', 90)">
+      Add to Cart
+    </button>
+  </div>
+
+   <div class="card">
+    <img src="https://i5.walmartimages.com/seo/50-Pack-Disposable-Small-
+    Coffee-Cups-8-oz-Insulated-Ripple-Go-Kraft-Paper-Coffee-Cups-Lids-Stirring-Straws-Included-Hot-Drinks-150-Total-Pcs_5d0cba28-1fa7-4c5a-9ce5-b51dbd1e9f28.06883db83411189126500cd69c7ee23f.jpeg" alt="coffe cup">
+    <h3>Ripp cups</h3>
+    <h4 class="price">₹50/20pcs</h4>
+    <button class="btn" onclick="addToCart('coffe cup', 90)">
+      Add to Cart
+    </button>
+  </div>
+
+  </div>
+</section>
+
+<footer>
+  <div class="footer-container">
+    <div>
+      <h3>Uttam Enterprise</h3>
+      <p>Wholesale disposable products supplier.</p>
+    </div>
+
+    <div>
+      <h3>Quick Links</h3>
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="cart.html">Cart</a>
+      <a href="contact.html">Contact</a>
+    </div>
+
+    <div>
+      <h3>Contact</h3>
+      <p>📞 9877xxxxxx</p>
+      <p>📧 uttamenterprise@gmail.com</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">© 2026 Uttam Enterprise</div>
+</footer>
+
+<script src="cart.js"></script>
+</body>
+</html>

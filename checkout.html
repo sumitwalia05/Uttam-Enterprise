@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Checkout - Uttam Enterprise</title>
+  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+</head>
+<body>
+
+<header>
+  <div class="logo">Uttam Enterprise</div>
+  <nav>
+    <ul>
+      <li><a href="cart.html">← Back to Cart</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="checkout">
+
+  <h2>Checkout</h2>
+
+  <!-- FORM CONNECTED TO PHP -->
+  <form id="checkout-form" action="checkout.php" method="POST">
+
+    <!-- CUSTOMER DETAILS -->
+    <div class="form-group">
+      <label>Full Name</label>
+      <input type="text" id="name" name="name" required>
+    </div>
+
+    <div class="form-group">
+      <label>Phone Number</label>
+      <input type="tel" id="phone" name="phone" maxlength="10" required>
+    </div>
+
+    <div class="form-group">
+      <label>Address</label>
+      <textarea id="address" name="address" required></textarea>
+    </div>
+
+    <div class="form-group">
+      <label>City</label>
+      <input type="text" id="city" name="city" required>
+    </div>
+
+    <div class="form-group">
+      <label>Pincode</label>
+      <input type="text" id="pincode" name="pincode" required>
+    </div>
+    <input type="hidden" name="total" id="hidden-total">
+    <input type="hidden" name="cart_data" id="cart-data">
+
+    <!-- ORDER SUMMARY -->
+    <div class="order-summary">
+      <h3>Order Summary</h3>
+      <div id="checkout-items"></div>
+      <h3>Total: ₹<span id="checkout-total">0</span></h3>
+    </div>
+
+    <button type="submit" class="checkout-btn">Place Order</button>
+
+  </form>
+
+</section>
+
+<script src="cart.js"></script>
+<script src="checkout.js"></script>
+
+<script>
+document.getElementById("checkout-form").addEventListener("submit", function (e) {
+
+  const name = document.getElementById("name").value.trim();
+  const phone = document.getElementById("phone").value.trim();
+  const city = document.getElementById("city").value.trim();
+  const pincode = document.getElementById("pincode").value.trim();
+
+  // ✅ FIXED TOTAL
+  let totalText = document.getElementById("checkout-total").innerText;
+  let totalValue = totalText.replace(/[^\d]/g, "");
+  document.getElementById("hidden-total").value = totalValue;
+
+  // ❌ empty cart check
+  if (totalValue == "" || totalValue == "0") {
+    alert("Your cart is empty ❌");
+    e.preventDefault();
+    return;
+  }
+
+  if (!/^[a-zA-Z ]+$/.test(name)) {
+    alert("Name should contain only letters");
+    e.preventDefault();
+    return;
+  }
+
+  if (!/^[0-9]{10}$/.test(phone)) {
+    alert("Phone must be 10 digits");
+    e.preventDefault();
+    return;
+  }
+
+  if (!/^[a-zA-Z ]+$/.test(city)) {
+    alert("City should contain only letters");
+    e.preventDefault();
+    return;
+  }
+
+  if (!/^[0-9]{6}$/.test(pincode)) {
+    alert("Pincode must be 6 digits");
+    e.preventDefault();
+    return;
+  }
+});
+</script>
+</body>
+</html>
